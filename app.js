@@ -48,7 +48,7 @@ const FIGURES = [
     rating: 4.8,
     reviews: 263,
     year: 2026,
-    image: 'assets/web-acrobat.jpg',
+    image: 'assets/webacrobat.jpg',
     alt: '1/12 scale red and blue web-slinging superhero action figure in crouching rooftop pose',
     description:
       'Built for extreme aerial acrobatics with double-ball diaphragm joints, butterfly shoulders, and toe hinges. Includes crisp raised webbing and swappable expressive eye lenses for comic-accurate wall-crawling setups.',
