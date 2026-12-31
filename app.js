@@ -77,7 +77,7 @@ const FIGURES = [
     rating: 4.8,
     reviews: 207,
     year: 2026,
-    image: 'assets/claw-mutant.jpg',
+    image: 'assets/clawmutant.jpg',
     alt: '1/12 scale yellow and black mutant action figure crouching with triple steel claws extended',
     description:
       'A fierce modern homage to the classic yellow-and-black cowl silhouette, engineered with deep crunch articulation for hunched predator poses and gleaming triple stainless-steel claws that never warp on the shelf.',
@@ -106,7 +106,7 @@ const FIGURES = [
     rating: 4.9,
     reviews: 184,
     year: 2025,
-    image: 'assets/iron-armor.jpg',
+    image: 'assets/ironarmor.jpg',
     alt: '1/6 scale crimson and gold armored action figure with glowing chest reactor on dark hexagonal pedestal',
     description:
       'Engineered with weighted die-cast chest and leg plates, high-gloss metallic crimson paintwork, and LED-lit arc reactor and repulsor palms. Articulated air-flaps and nano-shield mount points bring centerpiece presence to any glass cabinet.',
@@ -135,7 +135,7 @@ const FIGURES = [
     rating: 4.9,
     reviews: 149,
     year: 2025,
-    image: 'assets/shield-captain.jpg',
+    image: 'assets/shieldcaptain.jpg',
     alt: '1/6 scale tactical navy soldier action figure holding weathered concentric metallic shield',
     description:
       'Combines finely tailored navy scale-weave suit panels with real-stitched leather utility belts and a brushed die-cast concentric shield featuring magnetic forearm straps and subtle battle-scuff detailing.',
@@ -164,7 +164,7 @@ const FIGURES = [
     rating: 5.0,
     reviews: 94,
     year: 2026,
-    image: 'assets/stealth-king.jpg',
+    image: 'assets/stealthking.jpg',
     alt: '1/4 scale horned obsidian-armored knight action figure with tattered cape and violet energy veins on carved basalt pedestal',
     description:
       'Museum-grade 1/4 scale centerpiece pairing matte-obsidian layered armor and a weathered tattered shoulder cloak with UV-reactive violet energy veins etched across the breastplate and gauntlets.',
