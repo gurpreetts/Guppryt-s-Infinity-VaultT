@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marvel Vault — Collector Action Figure Archive</title>
+  <meta name="description" content="Explore museum-grade Marvel action figures across 1/12, 1/6, and 1/4 scales with articulation specs, display guides, and a saved wishlist." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Marvel Vault home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="26" height="26" fill="none">
+            <path d="M16 2L28 7V15.5C28 22.8 22.9 28.4 16 30.5C9.1 28.4 4 22.8 4 15.5V7L16 2Z" fill="#E62429" />
+            <path d="M16 6L24.2 9.4V15.3C24.2 20.6 20.7 24.7 16 26.4C11.3 24.7 7.8 20.6 7.8 15.3V9.4L16 6Z" fill="#0B0E14" />
+            <path d="M16 9.5L18.1 14H23L19 16.9L20.5 21.5L16 18.6L11.5 21.5L13 16.9L9 14H13.9L16 9.5Z" fill="#F5B82E" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">MARVEL VAULT</span>
+          <span class="brand-sub">Action Figure Archive</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary navigation">
+        <a href="#spotlight">Spotlight</a>
+        <a href="#collection">Collection</a>
+        <a href="#scale-guide">Scale Guide</a>
+        <a href="#tips">Display Tips</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="wishlist-trigger" id="wishlistOpenBtn" type="button" aria-label="Open saved wishlist">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+          </svg>
+          <span class="wishlist-label">Wishlist</span>
+          <span class="wishlist-badge" id="wishlistCount">0</span>
+        </button>
+
+        <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mainNav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero" aria-label="Featured showcase">
+      <div class="hero-media">
+        <img src="assets/hero-showcase.jpg" alt="Museum-lit collector display of superhero action figures on matte black pedestals" class="hero-bg" />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-eyebrow">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span>Wave 04 Collector Archive</span>
+        </div>
+
+        <h1 class="hero-title">
+          Iconic Heroes.<br />
+          <span class="text-accent">Sculpted in Scale.</span>
+        </h1>
+
+        <p class="hero-description">
+          A curated showcase of articulated, die-cast, and museum-grade Marvel action figures — complete with full accessory breakdowns, scale fitting tools, and a personal collector wishlist.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#collection" class="btn btn-primary">
+            Explore Collection
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+          <a href="#scale-guide" class="btn btn-ghost">Compare Scales</a>
+        </div>
+
+        <div class="hero-stats" role="list" aria-label="Archive highlights">
+          <div class="stat-item" role="listitem">
+            <span class="stat-value" id="statFigureCount">06</span>
+            <span class="stat-label">Cataloged Figures</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-item" role="listitem">
+            <span class="stat-value">32+</span>
+            <span class="stat-label">Avg. Articulation</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-item" role="listitem">
+            <span class="stat-value">3</span>
+            <span class="stat-label">Scales: 1/12 • 1/6 • 1/4</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-item" role="listitem">
+            <span class="stat-value">4.9</span>
+            <span class="stat-label">Collector Rating</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Spotlight -->
+    <section class="section spotlight-section" id="spotlight" aria-labelledby="spotlightHeading">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <p class="section-kicker">Featured Release</p>
+            <h2 class="section-title" id="spotlightHeading">Collector's Spotlight</h2>
+          </div>
+          <div class="spotlight-controls" aria-label="Cycle spotlight figure">
+            <span class="spotlight-index mono" id="spotlightIndex">01 / 06</span>
+            <button class="icon-btn" id="spotlightPrev" type="button" aria-label="Previous spotlight figure">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+            </button>
+            <button class="icon-btn" id="spotlightNext" type="button" aria-label="Next spotlight figure">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <article class="spotlight-card" id="spotlightCard">
+          <!-- Populated by app.js -->
+        </article>
+      </div>
+    </section>
+
+    <!-- Collection Catalog -->
+    <section class="section catalog-section" id="collection" aria-labelledby="collectionHeading">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <p class="section-kicker">The Vault</p>
+            <h2 class="section-title" id="collectionHeading">Action Figure Collection</h2>
+          </div>
+          <p class="catalog-results mono" id="catalogResults">Showing 6 of 6 figures</p>
+        </div>
+
+        <!-- Filter & Search Controls -->
+        <div class="toolbar">
+          <div class="filter-pills" id="seriesFilters" role="tablist" aria-label="Filter by series">
+            <button class="pill active" type="button" data-series="All" role="tab" aria-selected="true">All</button>
+            <button class="pill" type="button" data-series="Avengers" role="tab" aria-selected="false">Avengers</button>
+            <button class="pill" type="button" data-series="Spider-Verse" role="tab" aria-selected="false">Spider-Verse</button>
+            <button class="pill" type="button" data-series="X-Men" role="tab" aria-selected="false">X-Men</button>
+            <button class="pill" type="button" data-series="Mystic" role="tab" aria-selected="false">Mystic</button>
+          </div>
+
+          <div class="toolbar-controls">
+            <label class="search-box" aria-label="Search figures">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <input type="search" id="searchInput" placeholder="Search hero, suit, accessory..." autocomplete="off" />
+            </label>
+
+            <select id="scaleFilter" class="select-control" aria-label="Filter by scale">
+              <option value="All">All Scales</option>
+              <option value="1/12">1/12 Scale (6")</option>
+              <option value="1/6">1/6 Scale (12")</option>
+              <option value="1/4">1/4 Scale (18")</option>
+            </select>
+
+            <select id="sortSelect" class="select-control" aria-label="Sort figures">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="rating-desc">Top Rated</option>
+              <option value="articulation-desc">Most Articulated</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Figure Grid -->
+        <div class="figure-grid" id="figureGrid">
+          <!-- Populated by app.js -->
+        </div>
+
+        <!-- Empty State -->
+        <div class="empty-state" id="emptyState" hidden>
+          <h3>No matching figures in the vault</h3>
+          <p>Try clearing your search term or selecting a different series or scale.</p>
+          <button class="btn btn-ghost" id="resetFiltersBtn" type="button">Reset Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scale Guide & Shelf Fit Tool -->
+    <section class="section scale-section" id="scale-guide" aria-labelledby="scaleHeading">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <p class="section-kicker">Collector Reference</p>
+            <h2 class="section-title" id="scaleHeading">Scale &amp; Shelf Fit Guide</h2>
+          </div>
+          <div class="shelf-checker">
+            <label for="shelfHeightSelect" class="mono">My Shelf Clearance:</label>
+            <select id="shelfHeightSelect" class="select-control">
+              <option value="10">10 inches (25 cm)</option>
+              <option value="15" selected>15 inches (38 cm)</option>
+              <option value="20">20 inches (51 cm)</option>
+              <option value="26">26 inches (66 cm)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="scale-grid" id="scaleGrid">
+          <article class="scale-card" data-min-clearance="9">
+            <div class="scale-visual">
+              <div class="scale-bar bar-1-12">
+                <span class="mono">6"</span>
+              </div>
+              <span class="fit-badge" data-fit-label>Fits Shelf</span>
+            </div>
+            <div class="scale-body">
+              <div class="scale-header">
+                <h3>1/12 Scale</h3>
+                <span class="mono scale-tag">~15 cm / 6 in</span>
+              </div>
+              <p>Ideal for dense team battle dioramas, dynamic flight poses, and compact bookshelves without breaking the budget.</p>
+              <ul class="scale-specs">
+                <li><span>Typical Price</span><strong>$25 – $95</strong></li>
+                <li><span>Best Case</span><strong>Modular cubes / acrylic risers</strong></li>
+                <li><span>Min. Clearance</span><strong>9" (with flight stand)</strong></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="scale-card" data-min-clearance="15">
+            <div class="scale-visual">
+              <div class="scale-bar bar-1-6">
+                <span class="mono">12"</span>
+              </div>
+              <span class="fit-badge" data-fit-label>Fits Shelf</span>
+            </div>
+            <div class="scale-body">
+              <div class="scale-header">
+                <h3>1/6 Scale</h3>
+                <span class="mono scale-tag">~30 cm / 12 in</span>
+              </div>
+              <p>The collector sweet spot: tailored fabric suits, die-cast armor joints, magnetic accessories, and lifelike head sculpts.</p>
+              <ul class="scale-specs">
+                <li><span>Typical Price</span><strong>$220 – $440</strong></li>
+                <li><span>Best Case</span><strong>Glass tower cabinet</strong></li>
+                <li><span>Min. Clearance</span><strong>15" (with base)</strong></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="scale-card" data-min-clearance="22">
+            <div class="scale-visual">
+              <div class="scale-bar bar-1-4">
+                <span class="mono">18"</span>
+              </div>
+              <span class="fit-badge" data-fit-label>Needs Taller Shelf</span>
+            </div>
+            <div class="scale-body">
+              <div class="scale-header">
+                <h3>1/4 Scale</h3>
+                <span class="mono scale-tag">~46 cm / 18 in</span>
+              </div>
+              <p>Centerpiece museum statement pieces with massive shelf presence, sculpted diorama bases, and LED-lit accents.</p>
+              <ul class="scale-specs">
+                <li><span>Typical Price</span><strong>$520 – $890</strong></li>
+                <li><span>Best Case</span><strong>Single-pedestal acrylic hood</strong></li>
+                <li><span>Min. Clearance</span><strong>22" (with diorama)</strong></li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Display & Care Tips -->
+    <section class="section tips-section" id="tips" aria-labelledby="tipsHeading">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <p class="section-kicker">Shelf Craft</p>
+            <h2 class="section-title" id="tipsHeading">Display &amp; Photography Tips</h2>
+          </div>
+        </div>
+
+        <div class="tips-grid">
+          <article class="tip-card">
+            <span class="tip-num mono">01</span>
+            <h3>Dual Rim Lighting</h3>
+            <p>Pair a cool backlight behind the figure with a warm 3000K key light angled 45 degrees off-center to carve out armor panel lines and metallic sheen.</p>
+          </article>
+          <article class="tip-card">
+            <span class="tip-num mono">02</span>
+            <h3>Counter-Balance Poses</h3>
+            <p>Twist the torso slightly opposite the hips and tuck the chin downward. Even subtle asymmetry turns a stiff standing toy into a heroic movie still.</p>
+          </article>
+          <article class="tip-card">
+            <span class="tip-num mono">03</span>
+            <h3>UV &amp; Dust Protection</h3>
+            <p>Keep painted PVC and fabric suits out of direct sunlight to stop yellowing. Add brush weather-stripping around glass cabinet seams to cut dusting in half.</p>
+          </article>
+          <article class="tip-card">
+            <span class="tip-num mono">04</span>
+            <h3>Track Every Wave</h3>
+            <p>Use the built-in Wishlist drawer to save grails, check total estimated value, and copy your list as clean Markdown for GitHub issues or collector logs.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-name">MARVEL VAULT</span>
+        <p>Fan-made action figure collector archive designed for zero-build hosting on GitHub Pages.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#spotlight">Spotlight</a>
+        <a href="#collection">Collection</a>
+        <a href="#scale-guide">Scale Guide</a>
+        <a href="#tips">Display Tips</a>
+      </div>
+      <p class="footer-note mono">Static HTML • CSS • JS &nbsp;|&nbsp; Ready for GitHub Pages</p>
+    </div>
+  </footer>
+
+  <!-- Figure Detail Modal -->
+  <div class="modal-backdrop" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-panel">
+      <button class="modal-close" id="modalCloseBtn" type="button" aria-label="Close figure details">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <div class="modal-content" id="modalContent">
+        <!-- Populated by app.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Wishlist Slide-Out Drawer -->
+  <div class="drawer-backdrop" id="wishlistDrawer" aria-hidden="true" hidden>
+    <aside class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+      <div class="drawer-header">
+        <div>
+          <p class="section-kicker">Saved Collection</p>
+          <h2 id="drawerTitle">Your Wishlist</h2>
+        </div>
+        <button class="icon-btn" id="wishlistCloseBtn" type="button" aria-label="Close wishlist">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="drawer-body" id="wishlistItems">
+        <!-- Populated by app.js -->
+      </div>
+
+      <div class="drawer-footer">
+        <div class="drawer-total">
+          <span>Estimated Value</span>
+          <strong class="mono" id="wishlistTotal">$0</strong>
+        </div>
+        <div class="drawer-actions">
+          <button class="btn btn-primary" id="copyWishlistBtn" type="button">Copy as Markdown</button>
+          <button class="btn btn-ghost" id="clearWishlistBtn" type="button">Clear</button>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
