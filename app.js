@@ -19,7 +19,7 @@ const FIGURES = [
     rating: 4.9,
     reviews: 121,
     year: 2026,
-    image: 'assets/thunderwarrior.jpg',
+    image: 'thunderwarrior.jpg',
     alt: '1/6 scale armored thunder warrior action figure with crimson cape raising electric warhammer',
     description:
       'Features weathered gunmetal scale sleeves, a deeply saturated crimson cape with hidden posing wire, and a die-cast forged warhammer surrounded by translucent crackling lightning arcs.',
